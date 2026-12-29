@@ -1,0 +1,12 @@
+build/
+bin/
+.godot/
+.vs/
+.vscode/
+src_backup/
+code-crash-godot/
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb

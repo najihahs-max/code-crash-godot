@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://cwepaxwk5w8s5"]
+
+[node name="CodeCrashGame" type="CodeCrashGame" unique_id=1522027696]
+position = Vector2(3, 5)
